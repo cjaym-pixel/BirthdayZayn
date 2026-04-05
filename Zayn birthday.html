@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>HELLO THERE ZAYN</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      overflow: hidden;
+      font-family: Pacifico, Pacifico;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+    }
+
+    /* Ocean background */
+    .ocean {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(to top, #003366, #0077be);
+      overflow: hidden;
+      z-index: -1;
+    }
+
+    /* Waves */
+    .wave {
+      position: absolute;
+      width: 200%;
+      height: 200px;
+      background: rgba(255,255,255,0.2);
+      border-radius: 43%;
+      animation: waveMove 8s linear infinite;
+    }
+
+    .wave:nth-child(1) {
+      bottom: 0;
+      left: -50%;
+      animation-duration: 10s;
+      opacity: 0.6;
+    }
+
+    .wave:nth-child(2) {
+      bottom: 20px;
+      left: -50%;
+      animation-duration: 15s;
+      opacity: 0.4;
+    }
+
+    .wave:nth-child(3) {
+      bottom: 40px;
+      left: -50%;
+      animation-duration: 20s;
+      opacity: 0.3;
+    }
+
+    @keyframes waveMove {
+      from { transform: translateX(0); }
+      to { transform: translateX(-50%); }
+    }
+
+    .card {
+      background: rgba(0, 0, 50, 0.6);
+      padding: 30px;
+      border-radius: 15px;
+      text-align: center;
+      box-shadow: 0 0 20px rgba(0,0,0,0.4);
+      max-width: 400px;
+    }
+
+    h1 {
+      font-size: 2.5em;
+    }
+
+    p {
+      font-size: 1.8em;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 10px;
+      background: #00c3ff;
+      color: white;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #0099cc;
+    }
+
+    .footer {
+      margin-top: 20px;
+      font-size: 1.5em;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+<body>
+
+<div class="ocean">
+  <div class="wave"></div>
+  <div class="wave"></div>
+  <div class="wave"></div>
+</div>
+
+<div class="card">
+  <!-- EDIT HERE -->
+  <h1>Happy Birthday Zayn! 🎉</h1>
+  <p>In the future, may your games be filled with more wins than a smurf in Herald 🌊</p>
+  <p>Good Game Well Played for a year in this world! 🌊</p>
+
+  <button onclick="showMessage()">Click for Surprise</button>
+
+  <div class="footer">From: Tito Carlo 😎🤟</div>
+</div>
+
+<script>
+  function showMessage() {
+    alert("Jeremiah 29:11 For I know the plans I have for you,” declares the Lord, “plans to prosper you and not to harm you, plans to give you hope and a future.");
+  }
+</script>
+
+</body>
+</html>
